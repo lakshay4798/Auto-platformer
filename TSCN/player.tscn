@@ -159,10 +159,9 @@ jumpsound = NodePath("jumpsound")
 texture_filter = 1
 scale = Vector2(3, 3)
 sprite_frames = SubResource("SpriteFrames_o83p0")
-animation = &"walk"
-autoplay = "idle"
-frame = 5
-frame_progress = 0.4479488
+animation = &"jump"
+autoplay = "walk"
+frame_progress = 0.053950958
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1737867762]
 position = Vector2(-3, 6)
