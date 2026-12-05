@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dfpbtuo2wxkcb" path="res://SCRIPTS/player.gd" id="1_8okks"]
 [ext_resource type="Texture2D" uid="uid://cjtxp4sg5dv8j" path="res://ASSET/AnimationSheet_Character.png" id="1_mc0db"]
+[ext_resource type="AudioStream" uid="uid://cx0s7y4u6sc4y" path="res://ASSET/jump.wav" id="3_ljt5j"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_8okks"]
 atlas = ExtResource("1_mc0db")
@@ -150,8 +151,9 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_bspsl"]
 size = Vector2(48, 84)
 
-[node name="player" type="CharacterBody2D" unique_id=1172341290]
+[node name="player" type="CharacterBody2D" unique_id=1172341290 node_paths=PackedStringArray("jumpsound")]
 script = ExtResource("1_8okks")
+jumpsound = NodePath("jumpsound")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1215321308]
 texture_filter = 1
@@ -165,3 +167,6 @@ frame_progress = 0.4479488
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1737867762]
 position = Vector2(-3, 6)
 shape = SubResource("RectangleShape2D_bspsl")
+
+[node name="jumpsound" type="AudioStreamPlayer2D" parent="." unique_id=505138726]
+stream = ExtResource("3_ljt5j")
