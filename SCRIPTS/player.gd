@@ -3,16 +3,21 @@ extends CharacterBody2D
 @export var jumpsound: AudioStreamPlayer2D
 @onready var animation = $AnimatedSprite2D
 @onready var hit = $hit
+@onready var exit = $"../exit"
 
 @export var SPEED :int = 300
 const JUMP_VELOCITY = -500.0
 
-# 1 = right, -1 = left (kept outside _physics_process so it persists)
+
 var direction: int = 1
 var has_started: bool = false
+var has_hit : int = 0
+var was_on_wall := false
 
 
 func _input(event: InputEvent) -> void:
+	if Input.is_key_pressed(KEY_ESCAPE):
+		get_tree().change_scene_to_file("res://TSCN/start.tscn")
 	if Input.is_key_pressed(KEY_R):
 		get_tree().change_scene_to_file("res://TSCN/level_1.tscn")
 	if Input.is_key_pressed(KEY_F):
@@ -53,8 +58,11 @@ func _physics_process(delta: float) -> void:
 	# Flip direction when colliding with a wall.
 	if is_on_wall():
 		hit.play()
-		#await get_tree().create_timer(0.18).timeout
 		animation.animation = "walk"
+		if not was_on_wall:
+			has_hit +=1
+			if has_hit >=10 and "level_4" in get_tree().current_scene.name.to_lower():
+				exit.global_position = Vector2(100,478)
 		var wall_normal = get_wall_normal()
 		if wall_normal.x < 0:
 			direction = -1

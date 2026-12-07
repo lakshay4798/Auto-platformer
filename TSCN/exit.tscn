@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://c6vm7nec81cpu" path="res://ASSET/Tilemap/tiles.png" id="3_ordgy"]
 [ext_resource type="Texture2D" uid="uid://c8tsj5f7ie434" path="res://ASSET/Tilemap/tileset_48.png" id="4_rscef"]
 [ext_resource type="AudioStream" uid="uid://0hbs02xquul4" path="res://ASSET/mixkit-game-level-completed-2059.wav" id="5_s0w7t"]
+[ext_resource type="FontFile" uid="uid://duu2xft1cxyhx" path="res://ASSET/Square-Black.ttf" id="6_jtb3t"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rqyis"]
 size = Vector2(24, 98.75)
@@ -1179,5 +1180,14 @@ tile_set = SubResource("TileSet_s0w7t")
 
 [node name="sound" type="AudioStreamPlayer2D" parent="." unique_id=174407440]
 stream = ExtResource("5_s0w7t")
+
+[node name="Label" type="Label" parent="." unique_id=1157793719]
+offset_left = 35.0
+offset_top = 96.0
+offset_right = 62.0
+offset_bottom = 112.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("6_jtb3t")
+text = "EXIT"
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
