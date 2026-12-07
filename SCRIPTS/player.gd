@@ -9,12 +9,13 @@ const JUMP_VELOCITY = -500.0
 
 # 1 = right, -1 = left (kept outside _physics_process so it persists)
 var direction: int = 1
+var has_started: bool = false
 
 
 func _input(event: InputEvent) -> void:
-	if Input.is_key_pressed(KEY_T):
-		position = Vector2(0,60)
 	if Input.is_key_pressed(KEY_R):
+		get_tree().change_scene_to_file("res://TSCN/level_1.tscn")
+	if Input.is_key_pressed(KEY_F):
 		get_tree().reload_current_scene()
 	
 	
@@ -23,6 +24,12 @@ func _physics_process(delta: float) -> void:
 	if not is_on_floor():
 		velocity += get_gravity() * delta
 
+	if not has_started:
+		if Input.is_action_just_pressed("ui_accept"):
+			has_started = true
+			get_tree().call_group("start_text" , "hide")
+		move_and_slide()
+		return
 	# Handle jump.
 	if Input.is_action_just_pressed("ui_accept") and is_on_floor():
 		velocity.y = JUMP_VELOCITY

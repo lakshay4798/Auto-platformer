@@ -2,6 +2,7 @@ extends Area2D
 
 #@onready var player = $"."
 @export var packedscene = PackedScene
+@onready var complete = $sound
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -19,9 +20,9 @@ func _on_body_entered(body: Node2D) -> void:
 
 		if is_instance_valid(body):
 			body.set_physics_process(false)
-		
+		complete.play()
 		var tween := create_tween()
-		tween.tween_property(get_tree().current_scene, "modulate", Color.BLACK, 0.4)
+		tween.tween_property(get_tree().current_scene, "modulate", Color.BLACK, 0.8)
 		await tween.finished
 		get_tree().change_scene_to_packed.call_deferred(packedscene)
 		

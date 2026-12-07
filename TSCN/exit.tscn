@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://bfvcp3chs51tt" path="res://ASSET/Tilemap/black.png" id="2_rqyis"]
 [ext_resource type="Texture2D" uid="uid://c6vm7nec81cpu" path="res://ASSET/Tilemap/tiles.png" id="3_ordgy"]
 [ext_resource type="Texture2D" uid="uid://c8tsj5f7ie434" path="res://ASSET/Tilemap/tileset_48.png" id="4_rscef"]
+[ext_resource type="AudioStream" uid="uid://0hbs02xquul4" path="res://ASSET/mixkit-game-level-completed-2059.wav" id="5_s0w7t"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rqyis"]
 size = Vector2(24, 98.75)
@@ -1175,3 +1176,8 @@ shape = SubResource("RectangleShape2D_rqyis")
 texture_filter = 1
 tile_map_data = PackedByteArray(0, 0, 1, 0, 7, 0, 1, 0, 15, 0, 0, 0, 0, 0, 2, 0, 7, 0, 1, 0, 1, 0, 0, 0, 0, 0, 3, 0, 7, 0, 1, 0, 1, 0, 0, 0, 0, 0, 4, 0, 7, 0, 1, 0, 17, 0, 0, 0, 0, 0)
 tile_set = SubResource("TileSet_s0w7t")
+
+[node name="sound" type="AudioStreamPlayer2D" parent="." unique_id=174407440]
+stream = ExtResource("5_s0w7t")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
