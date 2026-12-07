@@ -2,9 +2,9 @@ extends CharacterBody2D
 
 @export var jumpsound: AudioStreamPlayer2D
 @onready var animation = $AnimatedSprite2D
-@export var SPEED :int = 300
+@onready var hit = $hit
 
-#const SPEED = 100.0
+@export var SPEED :int = 300
 const JUMP_VELOCITY = -500.0
 
 # 1 = right, -1 = left (kept outside _physics_process so it persists)
@@ -25,8 +25,11 @@ func _physics_process(delta: float) -> void:
 		velocity += get_gravity() * delta
 
 	if not has_started:
+		animation.animation = "idle"
 		if Input.is_action_just_pressed("ui_accept"):
 			has_started = true
+			animation.animation = "walk"
+			animation.animation = "walk"
 			get_tree().call_group("start_text" , "hide")
 		move_and_slide()
 		return
@@ -49,6 +52,8 @@ func _physics_process(delta: float) -> void:
 
 	# Flip direction when colliding with a wall.
 	if is_on_wall():
+		hit.play()
+		#await get_tree().create_timer(0.18).timeout
 		animation.animation = "walk"
 		var wall_normal = get_wall_normal()
 		if wall_normal.x < 0:

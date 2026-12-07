@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://bd7flo8mego4c" path="res://ASSET/Tilemap/Terrain (16x16).png" id="4_6hfwg"]
 [ext_resource type="PackedScene" uid="uid://bjopkvuv8s2qi" path="res://TSCN/death.tscn" id="5_oqvi8"]
 [ext_resource type="PackedScene" uid="uid://begpajj12pepo" path="res://TSCN/exit.tscn" id="7_btvct"]
+[ext_resource type="FontFile" uid="uid://duu2xft1cxyhx" path="res://ASSET/Square-Black.ttf" id="8_rtife"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_u5he2"]
 texture = ExtResource("2_ksw6i")
@@ -2562,6 +2563,17 @@ scale = Vector2(1.5, 1)
 [node name="Label" type="Label" parent="." unique_id=477006748 groups=["start_text"]]
 offset_left = 489.0
 offset_top = 253.0
-offset_right = 1689.0
-offset_bottom = 276.0
-text = "CLICK ANYWHERE TO CONTINUE"
+offset_right = 679.0
+offset_bottom = 269.0
+theme_override_fonts/font = ExtResource("8_rtife")
+theme_override_font_sizes/font_size = 25
+text = "CLICK SPACE TO CONTINUE"
+
+[node name="Label2" type="Label" parent="." unique_id=567879037]
+offset_left = 1219.0
+offset_top = 381.0
+offset_right = 1246.0
+offset_bottom = 397.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("8_rtife")
+text = "EXIT"

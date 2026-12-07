@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="AUTO PLATFORMER"
-run/main_scene="uid://df2cm67eb3bv3"
+run/main_scene="uid://b13wtcbx8e5oe"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 

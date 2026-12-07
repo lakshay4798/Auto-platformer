@@ -3,6 +3,8 @@
 [ext_resource type="Script" uid="uid://dfpbtuo2wxkcb" path="res://SCRIPTS/player.gd" id="1_8okks"]
 [ext_resource type="Texture2D" uid="uid://cjtxp4sg5dv8j" path="res://ASSET/AnimationSheet_Character.png" id="1_mc0db"]
 [ext_resource type="AudioStream" uid="uid://cx0s7y4u6sc4y" path="res://ASSET/jump.wav" id="3_ljt5j"]
+[ext_resource type="AudioStream" uid="uid://c1dpaly1p17hf" path="res://ASSET/music.ogg" id="4_o83p0"]
+[ext_resource type="AudioStream" uid="uid://b60qx4gn5dba2" path="res://ASSET/freesound_community-normal-hitnormal-84681.mp3" id="5_bspsl"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_8okks"]
 atlas = ExtResource("1_mc0db")
@@ -169,3 +171,12 @@ shape = SubResource("RectangleShape2D_bspsl")
 
 [node name="jumpsound" type="AudioStreamPlayer2D" parent="." unique_id=505138726]
 stream = ExtResource("3_ljt5j")
+
+[node name="bgmusic" type="AudioStreamPlayer2D" parent="." unique_id=2016447081]
+stream = ExtResource("4_o83p0")
+volume_db = -12.0
+autoplay = true
+
+[node name="hit" type="AudioStreamPlayer2D" parent="." unique_id=320296498]
+stream = ExtResource("5_bspsl")
+volume_db = -5.0

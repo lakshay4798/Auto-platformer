@@ -3423,11 +3423,12 @@ sources/0 = SubResource("TileSetAtlasSource_2o4vc")
 [node name="level_1" type="Node2D" unique_id=1455907583]
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1358971281]
-visible = false
 offset_right = 1280.0
 offset_bottom = 720.0
+color = Color(0.10980392, 0.16470589, 0.30980393, 1)
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1507432052]
+visible = false
 offset_left = -571.0
 offset_top = -2954.0
 offset_right = 1546.0
@@ -3446,7 +3447,7 @@ packedscene = ExtResource("6_2o4vc")
 
 [node name="player" parent="." unique_id=1172341290 instance=ExtResource("3_rws7c")]
 position = Vector2(43, 527)
-scale = Vector2(0.6, 0.6)
+scale = Vector2(0.5, 0.5)
 
 [node name="Label" type="Label" parent="." unique_id=499595531]
 offset_left = 71.0
@@ -3466,9 +3467,12 @@ theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("8_s1vte")
 text = "LEVEL 1"
 
-[node name="Label3" type="Label" parent="." unique_id=565032077 groups=["start_text"]]
+[node name="Label3" type="Label" parent="." unique_id=297263084 groups=["start_text"]]
 offset_left = 489.0
 offset_top = 253.0
-offset_right = 738.0
-offset_bottom = 276.0
-text = "CLICK ANYWHERE TO CONTINUE"
+offset_right = 679.0
+offset_bottom = 269.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("8_s1vte")
+theme_override_font_sizes/font_size = 25
+text = "CLICK SPACE TO CONTINUE"

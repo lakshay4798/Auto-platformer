@@ -339,9 +339,16 @@ theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("4_40b80")
 text = "LEVEL 2"
 
-[node name="Label3" type="Label" parent="." unique_id=1087163237 groups=["start_text"]]
+[node name="Label3" type="Label" parent="." unique_id=186277975 groups=["start_text"]]
 offset_left = 489.0
 offset_top = 253.0
-offset_right = 1689.0
-offset_bottom = 276.0
-text = "CLICK ANYWHERE TO CONTINUE"
+offset_right = 679.0
+offset_bottom = 269.0
+theme_override_fonts/font = ExtResource("4_40b80")
+theme_override_font_sizes/font_size = 25
+text = "CLICK SPACE TO CONTINUE"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=473366474]
+visible = false
+offset_right = 1280.0
+offset_bottom = 720.0
