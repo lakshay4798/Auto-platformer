@@ -15,7 +15,7 @@ var has_hit : int = 0
 var was_on_wall := false
 var has_die := false
 
-func _input(event: InputEvent) -> void:
+func _input(_event: InputEvent) -> void:
 	if Input.is_key_pressed(KEY_ESCAPE):
 		get_tree().change_scene_to_file("res://TSCN/start.tscn")
 	if Input.is_key_pressed(KEY_R):
