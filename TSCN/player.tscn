@@ -248,6 +248,7 @@ animations = [{
 size = Vector2(48, 84)
 
 [node name="player" type="CharacterBody2D" unique_id=1172341290 node_paths=PackedStringArray("jumpsound")]
+texture_filter = 1
 script = ExtResource("1_8okks")
 jumpsound = NodePath("jumpsound")
 
@@ -257,7 +258,8 @@ scale = Vector2(3, 3)
 sprite_frames = SubResource("SpriteFrames_o83p0")
 animation = &"idle"
 autoplay = "walk"
-frame_progress = 0.56099504
+frame = 1
+frame_progress = 0.09189224
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1737867762]
 position = Vector2(-3, 6)

@@ -2572,10 +2572,10 @@ theme_override_font_sizes/font_size = 25
 text = "CLICK SPACE TO CONTINUE"
 
 [node name="Label2" type="Label" parent="." unique_id=567879037]
-offset_left = 1219.0
-offset_top = 381.0
-offset_right = 1246.0
-offset_bottom = 397.0
+offset_left = 1218.0
+offset_top = 380.0
+offset_right = 1245.0
+offset_bottom = 396.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("8_rtife")
 text = "EXIT"

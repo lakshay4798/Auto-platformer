@@ -3,8 +3,8 @@
 [ext_resource type="Texture2D" uid="uid://c6vm7nec81cpu" path="res://ASSET/Tilemap/tiles.png" id="1_o4hhu"]
 [ext_resource type="PackedScene" uid="uid://dicxo6swa8iil" path="res://TSCN/player.tscn" id="2_ngt6j"]
 [ext_resource type="PackedScene" uid="uid://begpajj12pepo" path="res://TSCN/exit.tscn" id="3_vuppm"]
-[ext_resource type="PackedScene" uid="uid://b13wtcbx8e5oe" path="res://TSCN/start.tscn" id="3_wt7wa"]
 [ext_resource type="FontFile" uid="uid://duu2xft1cxyhx" path="res://ASSET/Square-Black.ttf" id="4_1m2o5"]
+[ext_resource type="PackedScene" uid="uid://xo461uihr0pv" path="res://TSCN/level_6.tscn" id="4_wt7wa"]
 [ext_resource type="PackedScene" uid="uid://bjopkvuv8s2qi" path="res://TSCN/death.tscn" id="5_sqqdj"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ngt6j"]
@@ -1304,17 +1304,17 @@ scale = Vector2(1.5, 1)
 
 [node name="exit" parent="." unique_id=1372207421 instance=ExtResource("3_vuppm")]
 position = Vector2(1195, 461)
-packedscene = ExtResource("3_wt7wa")
+packedscene = ExtResource("4_wt7wa")
 
 [node name="player" parent="." unique_id=1172341290 instance=ExtResource("2_ngt6j")]
 position = Vector2(85, 126)
 scale = Vector2(0.5, 0.5)
 
 [node name="Label" type="Label" parent="." unique_id=1268180452]
-offset_left = 1230.0
-offset_top = 557.0
-offset_right = 1257.0
-offset_bottom = 573.0
+offset_left = 1229.0
+offset_top = 556.0
+offset_right = 1256.0
+offset_bottom = 572.0
 theme_override_fonts/font = ExtResource("4_1m2o5")
 text = "EXIT"
 
@@ -1367,3 +1367,12 @@ theme_override_colors/font_color = Color(0.9542096, 0.95420974, 0.9542095, 1)
 theme_override_fonts/font = ExtResource("4_1m2o5")
 theme_override_font_sizes/font_size = 25
 text = "CLICK SPACE TO CONTINUE"
+
+[node name="Label3" type="Label" parent="." unique_id=538744898]
+offset_left = 580.0
+offset_top = 5.0
+offset_right = 628.0
+offset_bottom = 21.0
+theme_override_colors/font_color = Color(0.823326, 0.82332605, 0.823326, 1)
+theme_override_fonts/font = ExtResource("4_1m2o5")
+text = "LEVEL 5"

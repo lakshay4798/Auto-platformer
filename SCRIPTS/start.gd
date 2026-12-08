@@ -11,7 +11,7 @@ func _ready() -> void:
 	player.animation.animation = "idle"
 	
 
-func _input(event: InputEvent) -> void:
+func _input(_event: InputEvent) -> void:
 	if Input.is_key_pressed(KEY_SPACE):
 		click.play()
 		await get_tree().create_timer(0.15).timeout

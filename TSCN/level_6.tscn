@@ -3030,6 +3030,7 @@ tile_set = SubResource("TileSet_6dw81")
 [node name="exit" parent="." unique_id=1372207421 instance=ExtResource("5_p5uqc")]
 position = Vector2(1192, 270)
 packedscene = ExtResource("7_ulmkt")
+wrong_door = true
 
 [node name="player" parent="." unique_id=1172341290 instance=ExtResource("4_c14y5")]
 position = Vector2(41, 56)
@@ -3039,25 +3040,25 @@ scale = Vector2(0.5, 0.5)
 position = Vector2(242, 17)
 
 [node name="MeshInstance2D" type="MeshInstance2D" parent="spikes" unique_id=160155640]
-modulate = Color(0.6901961, 0.36862746, 0.1764706, 1)
+modulate = Color(0.52156866, 0.5529412, 0.6, 1)
 position = Vector2(116, 671)
 scale = Vector2(18.999998, -34.000015)
 mesh = SubResource("PrismMesh_7bxtu")
 
 [node name="MeshInstance2D2" type="MeshInstance2D" parent="spikes" unique_id=1449868513]
-modulate = Color(0.6901961, 0.36862746, 0.1764706, 1)
+modulate = Color(0.52156866, 0.5529412, 0.6, 1)
 position = Vector2(135, 671)
 scale = Vector2(18.999998, -34.000015)
 mesh = SubResource("PrismMesh_7bxtu")
 
 [node name="MeshInstance2D3" type="MeshInstance2D" parent="spikes" unique_id=543779155]
-modulate = Color(0.6901961, 0.36862746, 0.1764706, 1)
+modulate = Color(0.52156866, 0.5529412, 0.6, 1)
 position = Vector2(153.99998, 671)
 scale = Vector2(18.999998, -34.000015)
 mesh = SubResource("PrismMesh_7bxtu")
 
 [node name="MeshInstance2D4" type="MeshInstance2D" parent="spikes" unique_id=1039693497]
-modulate = Color(0.6901961, 0.36862746, 0.1764706, 1)
+modulate = Color(0.52156866, 0.5529412, 0.6, 1)
 position = Vector2(172.99998, 671)
 scale = Vector2(18.999998, -34.000015)
 mesh = SubResource("PrismMesh_7bxtu")
@@ -3076,10 +3077,10 @@ position = Vector2(57, -40)
 shape = SubResource("RectangleShape2D_ulmkt")
 
 [node name="Label" type="Label" parent="." unique_id=1805092671]
-offset_left = 1227.0
-offset_top = 366.0
-offset_right = 1254.0
-offset_bottom = 382.0
+offset_left = 1226.0
+offset_top = 365.0
+offset_right = 1253.0
+offset_bottom = 381.0
 theme_override_fonts/font = ExtResource("7_7bxtu")
 text = "EXIT"
 
@@ -3092,3 +3093,12 @@ theme_override_colors/font_color = Color(0.70131457, 0.70131457, 0.70131457, 1)
 theme_override_fonts/font = ExtResource("7_7bxtu")
 theme_override_font_sizes/font_size = 25
 text = "CLICK SPACE TO CONTINUE"
+
+[node name="Label3" type="Label" parent="." unique_id=1001660565]
+offset_left = 581.0
+offset_top = 18.0
+offset_right = 629.0
+offset_bottom = 34.0
+theme_override_colors/font_color = Color(0.7313316, 0.7313315, 0.73133147, 1)
+theme_override_fonts/font = ExtResource("7_7bxtu")
+text = "LEVEL 6"

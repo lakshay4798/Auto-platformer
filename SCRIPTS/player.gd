@@ -30,7 +30,6 @@ func die() -> void:
 	velocity = Vector2.ZERO
 	animation.play("die2")
 
-
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
 	if not is_on_floor():
@@ -59,6 +58,9 @@ func _physics_process(delta: float) -> void:
 			SPEED = 250
 		else:
 			SPEED = 100
+	if "level_7" in get_tree().current_scene.name.to_lower():
+		#SPEED = 1000.0
+		pass #make this level after some seconds player speed automatically fast , and screen p text bhi aanaa chaiye
 	move_and_slide()
 
 	# Flip direction when colliding with a wall.

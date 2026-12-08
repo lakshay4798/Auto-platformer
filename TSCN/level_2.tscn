@@ -322,11 +322,11 @@ scale = Vector2(0.6, 0.6)
 SPEED = 100
 
 [node name="Label" type="Label" parent="." unique_id=1819047448]
-offset_left = 1203.0
+offset_left = 1202.0
 offset_top = 61.0
-offset_right = 1230.0
+offset_right = 1229.0
 offset_bottom = 77.0
-theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("4_40b80")
 text = "EXIT"
 
@@ -338,6 +338,15 @@ offset_bottom = 33.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("4_40b80")
 text = "LEVEL 2"
+
+[node name="Label4" type="Label" parent="." unique_id=638769942]
+offset_left = 547.0
+offset_top = 30.0
+offset_right = 714.0
+offset_bottom = 46.0
+theme_override_colors/font_color = Color(0, 0, 0, 0.40784314)
+theme_override_fonts/font = ExtResource("4_40b80")
+text = "FOR FAST SPEED PRESS \"S\""
 
 [node name="Label3" type="Label" parent="." unique_id=186277975 groups=["start_text"]]
 offset_left = 489.0
