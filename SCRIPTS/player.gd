@@ -13,7 +13,7 @@ var direction: int = 1
 var has_started: bool = false
 var has_hit : int = 0
 var was_on_wall := false
-
+var has_die := false
 
 func _input(event: InputEvent) -> void:
 	if Input.is_key_pressed(KEY_ESCAPE):
@@ -23,12 +23,18 @@ func _input(event: InputEvent) -> void:
 	if Input.is_key_pressed(KEY_F):
 		get_tree().reload_current_scene()
 	
-	
+
+func die() -> void:
+	has_die = true
+	set_physics_process(false)
+	velocity = Vector2.ZERO
+	animation.play("die2")
+
+
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
 	if not is_on_floor():
 		velocity += get_gravity() * delta
-
 	if not has_started:
 		animation.animation = "idle"
 		if Input.is_action_just_pressed("ui_accept"):
