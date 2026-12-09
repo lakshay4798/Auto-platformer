@@ -4,8 +4,8 @@
 [ext_resource type="Texture2D" uid="uid://c8tsj5f7ie434" path="res://ASSET/Tilemap/tileset_48.png" id="2_3bngx"]
 [ext_resource type="PackedScene" uid="uid://dicxo6swa8iil" path="res://TSCN/player.tscn" id="2_mq4dt"]
 [ext_resource type="PackedScene" uid="uid://begpajj12pepo" path="res://TSCN/exit.tscn" id="3_mq4dt"]
-[ext_resource type="PackedScene" uid="uid://b13wtcbx8e5oe" path="res://TSCN/start.tscn" id="4_434vy"]
 [ext_resource type="PackedScene" uid="uid://bjopkvuv8s2qi" path="res://TSCN/death.tscn" id="4_knok3"]
+[ext_resource type="PackedScene" uid="uid://bq84voh07e2bl" path="res://TSCN/end.tscn" id="5_tg21h"]
 [ext_resource type="Script" uid="uid://dcdca2ipx0ibg" path="res://SCRIPTS/speedincrease.gd" id="6_2yaa2"]
 [ext_resource type="FontFile" uid="uid://duu2xft1cxyhx" path="res://ASSET/Square-Black.ttf" id="6_tg21h"]
 
@@ -627,7 +627,7 @@ text = "EXIT"
 
 [node name="exit2" parent="." unique_id=638206946 instance=ExtResource("3_mq4dt")]
 position = Vector2(-672, 429)
-packedscene = ExtResource("4_434vy")
+packedscene = ExtResource("5_tg21h")
 
 [node name="Label2" type="Label" parent="exit2" unique_id=2090138807]
 offset_left = 34.0

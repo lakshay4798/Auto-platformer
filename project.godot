@@ -15,6 +15,10 @@ run/main_scene="uid://b13wtcbx8e5oe"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 
+[autoload]
+
+Gamemanager="*uid://c8ab8mtf58uab"
+
 [display]
 
 window/size/viewport_width=1280

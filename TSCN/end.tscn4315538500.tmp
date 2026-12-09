@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bq84voh07e2bl"]
+
+[ext_resource type="Script" uid="uid://d13my4x1mffo8" path="res://SCRIPTS/end.gd" id="1_sn1f8"]
+
+[node name="end" type="Control" unique_id=1206548698]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_sn1f8")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=16739011]
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+
+[node name="timelabel" type="Label" parent="." unique_id=611981476]
+layout_mode = 0
+offset_left = 394.0
+offset_top = 124.0
+offset_right = 458.0
+offset_bottom = 147.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "00:00:00"

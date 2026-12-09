@@ -1,0 +1,111 @@
+[gd_scene format=3 uid="uid://bq84voh07e2bl"]
+
+[ext_resource type="Script" uid="uid://d13my4x1mffo8" path="res://SCRIPTS/end.gd" id="1_sn1f8"]
+[ext_resource type="FontFile" uid="uid://duu2xft1cxyhx" path="res://ASSET/Square-Black.ttf" id="2_fhwdw"]
+[ext_resource type="FontFile" uid="uid://cb5j7dbljmqqo" path="res://ASSET/Pikselator Wide.ttf" id="3_govhh"]
+[ext_resource type="AudioStream" uid="uid://clg3kbjewptm1" path="res://ASSET/mixkit-mouse-click-close-1113.wav" id="4_n5tct"]
+
+[node name="end" type="Control" unique_id=1206548698]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1280.0
+offset_bottom = -720.0
+script = ExtResource("1_sn1f8")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=16739011]
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(0.11372549, 0.16470589, 0.3137255, 1)
+
+[node name="timelabel" type="Label" parent="." unique_id=611981476]
+layout_mode = 0
+offset_left = 552.0
+offset_top = 390.0
+offset_right = 727.0
+offset_bottom = 441.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_fonts/font = ExtResource("2_fhwdw")
+theme_override_font_sizes/font_size = 50
+text = "00:00:00"
+
+[node name="label3" type="Label" parent="." unique_id=169952519]
+layout_mode = 0
+offset_left = 689.0
+offset_top = 436.0
+offset_right = 785.0
+offset_bottom = 456.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_fonts/font = ExtResource("2_fhwdw")
+theme_override_font_sizes/font_size = 20
+text = "Press Space"
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=891246572]
+custom_minimum_size = Vector2(1280, 720)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="CenterContainer" unique_id=1016158445]
+layout_mode = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_fonts/font = ExtResource("3_govhh")
+theme_override_font_sizes/font_size = 70
+text = "COMPLETEEE!!!"
+
+[node name="Label" type="Label" parent="." unique_id=803575158]
+layout_mode = 0
+offset_left = 510.0
+offset_top = 385.0
+offset_right = 1695.0
+offset_bottom = 741.0
+rotation = 1.5707964
+theme_override_constants/line_spacing = -28
+theme_override_constants/paragraph_spacing = -8
+theme_override_constants/shadow_offset_x = 5
+theme_override_fonts/font = ExtResource("2_fhwdw")
+theme_override_font_sizes/font_size = 20
+text = "|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|"
+
+[node name="Label2" type="Label" parent="." unique_id=71965468]
+layout_mode = 0
+offset_left = 1213.0
+offset_top = 704.0
+offset_right = 1280.0
+offset_bottom = 720.0
+theme_override_colors/font_color = Color(0.3191482, 0.41712788, 0.69213444, 1)
+theme_override_fonts/font = ExtResource("2_fhwdw")
+theme_override_font_sizes/font_size = 15
+text = "By Lakshay"
+
+[node name="click" type="AudioStreamPlayer2D" parent="." unique_id=2041789341]
+stream = ExtResource("4_n5tct")

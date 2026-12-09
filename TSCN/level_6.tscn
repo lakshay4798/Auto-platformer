@@ -6,8 +6,8 @@
 [ext_resource type="PackedScene" uid="uid://dicxo6swa8iil" path="res://TSCN/player.tscn" id="4_c14y5"]
 [ext_resource type="PackedScene" uid="uid://begpajj12pepo" path="res://TSCN/exit.tscn" id="5_p5uqc"]
 [ext_resource type="PackedScene" uid="uid://bjopkvuv8s2qi" path="res://TSCN/death.tscn" id="6_c14y5"]
+[ext_resource type="PackedScene" uid="uid://raaa5ef6llp1" path="res://TSCN/level_7.tscn" id="6_ulmkt"]
 [ext_resource type="FontFile" uid="uid://duu2xft1cxyhx" path="res://ASSET/Square-Black.ttf" id="7_7bxtu"]
-[ext_resource type="PackedScene" uid="uid://b13wtcbx8e5oe" path="res://TSCN/start.tscn" id="7_ulmkt"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gba10"]
 texture = ExtResource("1_khtcx")
@@ -3029,8 +3029,7 @@ tile_set = SubResource("TileSet_6dw81")
 
 [node name="exit" parent="." unique_id=1372207421 instance=ExtResource("5_p5uqc")]
 position = Vector2(1192, 270)
-packedscene = ExtResource("7_ulmkt")
-wrong_door = true
+packedscene = ExtResource("6_ulmkt")
 
 [node name="player" parent="." unique_id=1172341290 instance=ExtResource("4_c14y5")]
 position = Vector2(41, 56)
