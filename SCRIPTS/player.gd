@@ -61,6 +61,13 @@ func _physics_process(delta: float) -> void:
 	if "level_7" in get_tree().current_scene.name.to_lower():
 		#SPEED = 1000.0
 		pass #make this level after some seconds player speed automatically fast , and screen p text bhi aanaa chaiye
+	if "level_10" in get_tree().current_scene.name.to_lower():
+		if Input.is_key_pressed(KEY_Q):
+			SPEED = 500
+		elif Input.is_key_pressed(KEY_S):
+			SPEED = 100
+		else:
+			SPEED = 300
 	move_and_slide()
 
 	# Flip direction when colliding with a wall.

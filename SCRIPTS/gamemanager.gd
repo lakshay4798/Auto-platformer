@@ -43,5 +43,5 @@ func get_formatted_time() -> String:
 func finish_game(body):
 	if body.is_in_group("player") and game_started:
 		stop_timer()
-		print("ALL 7 LEVELS COMPLETED!")
+		print("ALL 10 LEVELS COMPLETED!")
 		print("TOTAL TIME: ", get_formatted_time())
