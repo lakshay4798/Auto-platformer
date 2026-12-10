@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://dicxo6swa8iil" path="res://TSCN/player.tscn" id="2_mq4dt"]
 [ext_resource type="PackedScene" uid="uid://begpajj12pepo" path="res://TSCN/exit.tscn" id="3_mq4dt"]
 [ext_resource type="PackedScene" uid="uid://bjopkvuv8s2qi" path="res://TSCN/death.tscn" id="4_knok3"]
-[ext_resource type="PackedScene" uid="uid://bq84voh07e2bl" path="res://TSCN/end.tscn" id="5_tg21h"]
+[ext_resource type="PackedScene" uid="uid://b22w1oynlovy" path="res://TSCN/level_8.tscn" id="5_tg21h"]
 [ext_resource type="Script" uid="uid://dcdca2ipx0ibg" path="res://SCRIPTS/speedincrease.gd" id="6_2yaa2"]
 [ext_resource type="FontFile" uid="uid://duu2xft1cxyhx" path="res://ASSET/Square-Black.ttf" id="6_tg21h"]
 
